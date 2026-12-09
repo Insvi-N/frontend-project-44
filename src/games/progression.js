@@ -1,11 +1,12 @@
 
 import runGame from '../index.js';
+import getRandomInt from '../utils.js';
 
 const taskDescription = 'What number is missing in the progression?'
 const gameMath = () => {
-  const firstNumber = Math.floor(Math.random() * 100);
-  const progressionStep = Math.floor(Math.random() * 10) + 1;
-  const progressionLength = Math.floor(Math.random() * 6) + 5;
+  const firstNumber = getRandomInt(0, 99);
+  const progressionStep = getRandomInt(1, 10);
+  const progressionLength = getRandomInt(5, 10);
 
   const progression = [];
 
@@ -16,7 +17,7 @@ const gameMath = () => {
     currentNumber += progressionStep;
   }
 
-  const hiddenIndex = Math.floor(Math.random() * progression.length);
+  const hiddenIndex = getRandomInt(0, progression.length - 1);
 
   const correctAnswer = progression[hiddenIndex];
 

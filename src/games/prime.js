@@ -1,8 +1,9 @@
 import runGame from '../index.js';
+import getRandomInt from '../utils.js';
 
 const taskDescription = 'Answer "yes" if given number is prime. Otherwise answer "no".'
 const gameMath = () => {
-  const randomInt = Math.floor(Math.random()*101);
+  const randomInt = getRandomInt(0, 99);
   const isPrime = (intToCheck) => {
     if (intToCheck < 2) {
       return false;

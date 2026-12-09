@@ -1,10 +1,11 @@
 
 import runGame from '../index.js';
+import getRandomInt from '../utils.js';
 
 const taskDescription = 'Find the greatest common divisor of given numbers.'
 const gameMath = () => {
-  const firstNumber = Math.floor(Math.random() * 100);
-  const secondNumber = Math.floor(Math.random() * 100);
+  const firstNumber = getRandomInt(0, 99);
+  const secondNumber = getRandomInt(0, 99);
   let divisor = Math.min(firstNumber, secondNumber);
   let correctAnswer;
 

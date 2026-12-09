@@ -1,12 +1,13 @@
 
 import runGame from '../index.js';
+import getRandomInt from '../utils.js';
 
 const taskDescription = 'What is the result of the expression?'
 const gameMath = () => {
-  const firstNumber = Math.floor(Math.random() * 100);
-  const secondNumber = Math.floor(Math.random() * 100);
+  const firstNumber = getRandomInt(0, 99);
+  const secondNumber = getRandomInt(0, 99);
   const operators = ['+', '-', '*'];
-  const operator = operators[Math.floor(Math.random() * operators.length)];
+  const operator = operators[getRandomInt(0, operators.length - 1)];
     
   let correctAnswer;
 

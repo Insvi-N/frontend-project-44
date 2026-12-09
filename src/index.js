@@ -1,5 +1,7 @@
 import readlineSync from 'readline-sync';
 
+const roundsCount = 3;
+
 const runGame = (taskDescription, gameMath) => {
   console.log('Welcome to the Brain Games!')
   const name = readlineSync.question('May I have your name?');
@@ -8,7 +10,7 @@ const runGame = (taskDescription, gameMath) => {
 
   let userCorrectAnswerCounter = 0;
   
-  while (userCorrectAnswerCounter < 3) {
+  while (userCorrectAnswerCounter < roundsCount) {
 
     const gameParameters = gameMath ()
     
